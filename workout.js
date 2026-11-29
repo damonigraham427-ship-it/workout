@@ -38,7 +38,7 @@ fetch('index.json', { cache: 'no-store' })
       const host = document.getElementById(elId);
       regions.forEach((rg, i2) => {
         const n = entries.filter(e => e.region === rg.key).length;
-        host.appendChild(woCard(rg.name, 'circle · ' + n + (n === 1 ? ' list' : ' lists'), WO_PALETTE[(i2 + off) % WO_PALETTE.length], () => {
+        host.appendChild(woCard(rg.name, n + (n === 1 ? ' list' : ' lists'), WO_PALETTE[(i2 + off) % WO_PALETTE.length], () => {
           location.href = 'workout-topics.html?body=' + rg.key;
         }));
       });
