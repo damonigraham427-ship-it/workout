@@ -139,3 +139,10 @@ button.choice.wrong { background: #fee2e2; border-color: #dc2626; }
 .cl-done { text-decoration: line-through; color: #64748b; }
 .cl-empty { color: #64748b; }
 .cl-add { display: flex; gap: 0.5em; margin-top: 0.6em; }
+.tp-editor { display: block; }
+.tp-ed-block { margin: 0.35rem 0; }
+.tp-ed-label { font-weight: 600; margin-right: 0.4rem; }
+.tp-ed-hint { color: #64748b; }
+.tp-ed-msg { color: #b91c1c; font-weight: 600; }
+.tp-editor input { margin-right: 0.4rem; padding: 0.3rem 0.5rem; }
+.tp-add-row input { flex: 1; padding: 0.4rem 0.6rem; }
